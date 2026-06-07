@@ -2,7 +2,7 @@
 
 A simple demo project.
 
-## Instalation
+## Installation
 
 Run the following to get started:
 
@@ -13,4 +13,4 @@ npm start
 
 ## Contributing
 
-Pull requests are welcme!
+Pull requests are welcome!
